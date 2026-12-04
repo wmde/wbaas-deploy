@@ -1,4 +1,4 @@
-resource "google_monitoring_dashboard" "incoming-traffic" {
+resource "google_monitoring_dashboard" "trivy-operator" {
   dashboard_json = file("./trivy-dashboard-json.json")
   project        = "wikibase-cloud"
 
