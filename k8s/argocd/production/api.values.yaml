@@ -54,7 +54,7 @@ app:
     tracingEnabled: false
   url: https://www.wikibase.cloud
 image:
-  tag: sha-04c4230
+  tag: sha-841ec6f
 ingress:
   annotations:
     kubernetes.io/ingress.class: nginx
