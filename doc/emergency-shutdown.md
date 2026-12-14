@@ -12,7 +12,7 @@ All traffic to all services can be blocked with a Google firewall rule. This can
 
 Activate the `drop-all-traffic-2` rule. You can directly [navigate to this rule](https://console.cloud.google.com/net-security/firewall-manager/firewall-policies/details/drop-all-traffic-2?project=wikibase-cloud).
 
-Click `edit`. Enable the rule. Click save.
+Click `edit`. Enable the rule. Click `save`.
 
 <img width="500" height="120" alt="image" src="https://github.com/user-attachments/assets/353b191a-db9e-4830-91c0-2468fbeda0c1" />
 <img width="300" height="112" alt="image" src="https://github.com/user-attachments/assets/8dfd1dfa-aad2-47e8-be79-1cd4e9b07615" />
