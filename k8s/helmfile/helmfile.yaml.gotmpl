@@ -9,8 +9,6 @@ repositories:
     url: https://kubernetes.github.io/ingress-nginx
   - name: prometheus-community
     url: https://prometheus-community.github.io/helm-charts
-  - name: istio
-    url: https://istio-release.storage.googleapis.com/charts
 
 environments:
   default:
@@ -44,9 +42,6 @@ helmfiles:
     values:
       - foo: null
   - path: prometheus-operator.yaml
-    values:
-      - foo: null
-  - path: istio-control-plane.yaml
     values:
       - foo: null
   - path: argo-cd.yaml.gotmpl
@@ -210,12 +205,6 @@ releases:
     namespace: monitoring
     chart: prometheus-community/prometheus-elasticsearch-exporter
     version: 7.2.1
-    <<: *default_release
-
-  - name: istio-service-mesh
-    namespace: istio-system
-    chart: wbstack/istio-service-mesh
-    version: 0.0.1
     <<: *default_release
 
   - name: superset
