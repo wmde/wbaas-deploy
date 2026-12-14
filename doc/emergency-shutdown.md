@@ -24,7 +24,7 @@ This action blocks all traffic but does leave the users with a readable error pa
 Create, merge and deploy a PR like [#3335](https://github.com/wmde/wbaas-deploy/pull/3335).
 
 ### Shutdown a specific service
-A specific service or services can be scaled to 0 if you are only worried about something specific. Create and merge a patch like [#3346](https://github.com/wmde/wbaas-deploy/pull/3346)
+A specific service or services can be scaled to 0 replica if you are only worried about something specific. Create and merge a patch like [#3346](https://github.com/wmde/wbaas-deploy/pull/3346)
 
 ## Communicate
 Make sure to communicate with the team including members of SCoT who are available to ensure the users are as informed as possible. Update [the status page](https://wmde.github.io/wikibase-cloud-status/) using the [git repository](https://github.com/wmde/wikibase-cloud-status/).
