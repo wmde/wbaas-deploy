@@ -1,7 +1,7 @@
 # Emergency Actions
 
 ## Purpose
-This document describes some actions that can fully or partially take Wikibase Cloud offline in case of some emergency. For example, if we discover a new security vulnerability that we feel is critical and we are unable to patch. It has documents a few options that should be possible for any engineer to take.
+This document describes some actions that can fully or partially take Wikibase Cloud offline in case of some emergency. For example, if we discover a new security vulnerability that we feel is critical and we are unable to patch. It documents a few options that should be possible for any engineer to take.
 
 ## Possible Actions to take
 
