@@ -8,7 +8,7 @@ This document describes some actions that can fully or partially take Wikibase C
 ### Block All traffic with the firewall
 This is the most drastic action and leaves the sites unusable and without a clear error message to users. This is suitable if there is an issue in our ingress-nginx or if you are uncertain where some issue might exist.
 
-All traffic to all services can be blocked with a google firewall rule. This can be done by clicking buttons on the [Google Cloud Console Firewall Rules](https://console.cloud.google.com/net-security/firewall-manager/firewall-policies/list?project=wikibase-cloud) page.
+All traffic to all services can be blocked with a Google firewall rule. This can be done by clicking buttons on the [Google Cloud Console Firewall Rules](https://console.cloud.google.com/net-security/firewall-manager/firewall-policies/list?project=wikibase-cloud) page.
 
 Activate the `drop-all-traffic-2` rule. You can directly [navigate to this rule](https://console.cloud.google.com/net-security/firewall-manager/firewall-policies/details/drop-all-traffic-2?project=wikibase-cloud).
 
