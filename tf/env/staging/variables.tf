@@ -37,7 +37,8 @@ variable "sql-passwords" {
     "staging-api",
     "staging-mediawiki-db-manager",
     "staging-backup-manager",
-    "staging-observer"
+    "staging-observer",
+    "staging-oauth-multiplexer"
   ]
 }
 
