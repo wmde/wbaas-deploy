@@ -54,6 +54,11 @@ variable "sql_password_observer" {
   sensitive = true
 }
 
+variable "sql_password_oauth_multiplexer" {
+  type      = string
+  sensitive = true
+}
+
 variable "redis_password" {
   type        = string
   description = "redis password for staging cluster"
